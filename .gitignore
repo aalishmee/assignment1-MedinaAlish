@@ -1,4 +1,3 @@
 node_modules/
-.envbody.json
-
-*.log
+.env
+body.json
