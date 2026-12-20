@@ -1,0 +1,99 @@
+{
+  "info": {
+    "name": "Assignment 1 — Songs API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01 GET / (info)",
+      "request": { "method": "GET", "url": "http://localhost:3000/" }
+    },
+    {
+      "name": "02 GET /api/songs",
+      "request": { "method": "GET", "url": "http://localhost:3000/api/songs" }
+    },
+    {
+      "name": "03 GET /api/songs?artist=Frank curl.exe http://localhost:3000/api/songsOcean",
+      "request": { "method": "GET", "url": "http://localhost:3000/api/songs?artist=Frank%20Ocean" }
+    },
+    {
+      "name": "04 GET /api/songs/:id",
+      "request": { "method": "GET", "url": "http://localhost:3000/api/songs/b1c2d3e4-0001-4000-8000-000000000001" }
+    },
+    {
+      "name": "05 POST /api/songs",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Novacane\",\"artist\":\"Frank Ocean\",\"genre\":\"R&B\",\"durationSec\":302}"
+        },
+        "url": "http://localhost:3000/api/songs"
+      }
+    },
+    {
+      "name": "06 PUT /api/songs/:id",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Thinkin Bout You (Remastered)\",\"artist\":\"Frank Ocean\",\"genre\":\"R&B\",\"durationSec\":205}"
+        },
+        "url": "http://localhost:3000/api/songs/b1c2d3e4-0001-4000-8000-000000000001"
+      }
+    },
+    {
+      "name": "07 PATCH /api/songs/:id",
+      "request": {
+        "method": "PATCH",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"durationSec\":210}"
+        },
+        "url": "http://localhost:3000/api/songs/b1c2d3e4-0001-4000-8000-000000000001"
+      }
+    },
+    {
+      "name": "08 DELETE /api/songs/:id",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/songs/b1c2d3e4-0002-4000-8000-000000000002"
+      }
+    },
+    {
+      "name": "E1 Invalid JSON",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{bad json" },
+        "url": "http://localhost:3000/api/songs"
+      }
+    },
+    {
+      "name": "E2 Validation error",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"durationSec\":-5}" },
+        "url": "http://localhost:3000/api/songs"
+      }
+    },
+    {
+      "name": "E3 Record not found (404)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/songs/does-not-exist"
+      }
+    },
+    {
+      "name": "E4 Method not allowed (405)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/"
+      }
+    }
+  ]
+}

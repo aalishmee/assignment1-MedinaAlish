@@ -1,0 +1,47 @@
+[
+  {
+    "id": "b1c2d3e4-0001-4000-8000-000000000001",
+    "title": "Thinkin Bout You",
+    "artist": "Frank Ocean",
+    "genre": "R&B",
+    "durationSec": 200,
+    "createdAt": "2027-01-10T09:00:00.000Z",
+    "updatedAt": "2027-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "b1c2d3e4-0002-4000-8000-000000000002",
+    "title": "Baby",
+    "artist": "Justin Bieber",
+    "genre": "Pop",
+    "durationSec": 225,
+    "createdAt": "2027-01-11T10:00:00.000Z",
+    "updatedAt": "2027-01-12T11:00:00.000Z"
+  },
+  {
+    "id": "b1c2d3e4-0003-4000-8000-000000000003",
+    "title": "Stateside",
+    "artist": "PinkPantheress",
+    "genre": "Pop",
+    "durationSec": 130,
+    "createdAt": "2027-01-09T08:00:00.000Z",
+    "updatedAt": "2027-01-14T16:30:00.000Z"
+  },
+  {
+    "id": "b1c2d3e4-0004-4000-8000-000000000004",
+    "title": "Symphony",
+    "artist": "Zara Larsson",
+    "genre": "Pop",
+    "durationSec": 195,
+    "createdAt": "2027-01-13T14:00:00.000Z",
+    "updatedAt": "2027-01-13T14:00:00.000Z"
+  },
+  {
+    "id": "b1c2d3e4-0005-4000-8000-000000000005",
+    "title": "Dirty Diana",
+    "artist": "Michael Jackson",
+    "genre": "Rock",
+    "durationSec": 280,
+    "createdAt": "2027-01-08T07:00:00.000Z",
+    "updatedAt": "2027-01-18T09:45:00.000Z"
+  }
+]

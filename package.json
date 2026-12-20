@@ -1,0 +1,12 @@
+{
+  "name": "assignment1-MedinaAlish",
+  "version": "1.0.0",
+  "description": "Songs API - Assignment 1",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
